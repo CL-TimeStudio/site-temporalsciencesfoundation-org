@@ -11,7 +11,9 @@ The Temporal Sciences Foundation website (www.temporalsciencesfoundation.org) as
 | `docs/404.html` | The not-found page |
 | `docs/assets/css/site.css` | The one stylesheet. All colours are in the token block at the top |
 | `docs/assets/fonts/` | Open Sans, upright and italic (SIL Open Font License; the licence text sits beside them) |
-| `docs/assets/img/` | The photograph of the top band in two widths, the icons |
+| `docs/assets/img/` | The photograph of the top band in two widths, the large icon |
+| `docs/favicon.ico`, `docs/favicon.png`, `docs/apple-touch-icon.png` | The site icons, at the web root, where browsers and phones look for them whatever the page says |
+| `docs/.nojekyll` | Tells GitHub Pages to serve the files as they are, with no site generator run |
 | `docs/CNAME` | The served name |
 | `gate/check-site.py` | The check to run before every commit |
 | `ci/` | The improvement queue |
